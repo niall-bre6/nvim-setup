@@ -1,0 +1,9 @@
+# local ignores - niall-bre6
+.vscode/
+tmp/
+build/
+.env.*.local
+*.bak
+*.swp
+lazy-lock.json
+.DS_Store
